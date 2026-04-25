@@ -1,0 +1,31 @@
+{
+  "permissions": {
+    "allow": [
+      "mcp__ElevenLabs__list_agents",
+      "mcp__ElevenLabs__create_agent",
+      "mcp__ElevenLabs__add_knowledge_base_to_agent",
+      "mcp__ElevenLabs__get_agent",
+      "Bash(curl:*)",
+      "Bash(python3:*)",
+      "Bash(source:*)",
+      "WebSearch",
+      "mcp__ElevenLabs__search_voice_library",
+      "WebFetch(domain:elevenlabs.io)",
+      "Bash(pip index:*)",
+      "Bash(pip search:*)",
+      "Bash(chmod:*)",
+      "Bash(# Get:*)",
+      "mcp__n8n-mcp__n8n_create_workflow",
+      "mcp__n8n-mcp__n8n_update_partial_workflow",
+      "mcp__n8n-mcp__n8n_test_workflow",
+      "mcp__n8n-mcp__n8n_list_workflows",
+      "mcp__n8n-mcp__n8n_executions",
+      "mcp__n8n-mcp__n8n_get_workflow",
+      "mcp__n8n-mcp__n8n_update_full_workflow"
+    ]
+  },
+  "enableAllProjectMcpServers": true,
+  "enabledMcpjsonServers": [
+    "ElevenLabs"
+  ]
+}
